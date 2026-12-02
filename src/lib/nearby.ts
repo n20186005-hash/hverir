@@ -1,3 +1,4 @@
+import { guidePhotos, southCoastPlaces } from './nearby-guides';
 import { nearbyData } from './nearby-data';
 import type { AppLocale } from './site';
 
@@ -6,6 +7,7 @@ export const AREA_NAMES = {
   krafla: { en: 'Krafla', zh: '克拉夫拉' },
   canyon: { en: 'Jökulsárgljúfur', zh: '杰古沙河峡谷' },
   coast: { en: 'Húsavík and the coast', zh: '胡萨维克与海岸' },
+  south: { en: 'South Coast · Vík area', zh: '冰岛南岸 · Vík 一带' },
   inland: { en: 'Inland North Iceland', zh: '冰岛北部内陆' },
 } as const;
 
@@ -45,7 +47,10 @@ export type NearbyPlace = {
   photos?: readonly Photo[];
 };
 
-export const nearbyPlaces: readonly NearbyPlace[] = nearbyData;
+export const nearbyPlaces: readonly NearbyPlace[] = [...nearbyData, ...southCoastPlaces].map((place) => {
+  const addedPhotos = guidePhotos[place.slug];
+  return addedPhotos ? { ...place, photos: [...(place.photos ?? []), ...addedPhotos] } : place;
+});
 const bySlug = new Map(nearbyPlaces.map((place) => [place.slug, place]));
 
 export function getNearbyPlace(slug: string) {
@@ -66,15 +71,14 @@ export function relatedPlaces(place: NearbyPlace) {
 export const NEARBY_TEXT = {
   en: {
     title: 'Places near Hverir',
-    description: 'Explore crater walks around Lake Mývatn, Krafla’s volcanic landscapes, the Jökulsárgljúfur canyon and North Iceland’s coast.',
-    map: 'Open in Google Maps',
+    description: 'Explore crater walks around Lake Mývatn, Krafla’s volcanic landscapes, the Jökulsárgljúfur canyon and North Iceland’s coast. For a separate South Coast trip, see the caves near Vík.',
+    map: 'Find this place in Google Maps',
     overview: 'About this stop',
     manager: 'Managed by',
-    managerPending: 'Site management is awaiting verification.',
     highlights: 'What to look for',
     walk: 'Getting there and visiting',
     photo: 'Photography',
-    faq: 'Frequently asked question',
+    faq: 'Frequently asked questions',
     sources: 'Visitor information and sources',
     sourceDate: 'Sources consulted November 20, 2026',
     related: 'More in this area',
@@ -82,11 +86,10 @@ export const NEARBY_TEXT = {
   },
   zh: {
     title: '赫维尔周边景点',
-    description: '从赫维尔出发，探索米湖的火山口步道、克拉夫拉火山地貌、杰古沙河峡谷和冰岛北部海岸。',
-    map: '在 Google 地图中打开',
+    description: '从赫维尔出发，探索米湖的火山口步道、克拉夫拉火山地貌、杰古沙河峡谷和冰岛北部海岸。Vík 附近的两座洞穴可另排进冰岛南岸行程。',
+    map: '在 Google 地图搜索此景点',
     overview: '景点介绍',
     manager: '管理单位',
-    managerPending: '管理单位待核实。',
     highlights: '主要看点',
     walk: '交通与游览',
     photo: '拍摄建议',

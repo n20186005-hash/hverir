@@ -29,7 +29,7 @@ function place(
 }
 
 export const nearbyData: readonly NearbyPlace[] = [
-  place('hverfjall', 'Hverfjall', 'Lake Mývatn', 'myvatn', 'https://ust.is/nattura/natturuverndarsvaedi/myvatn-og-laxa/hverfjall/', [
+  place('hverfjall', 'Hverfjall Volcano Trail', 'Reykjahlíð, Lake Mývatn', 'myvatn', 'https://ust.is/nattura/natturuverndarsvaedi/myvatn-og-laxa/hverfjall/', [
     'Hverfjall crater', 'Climb the black tephra ring above Lake Mývatn and see the scale of its crater from the rim.',
     'Hverfjall, also called Hverfell, is a broad tephra ring left by an explosive eruption about 2,500 years ago.',
     'From the rim, look into the bowl first, then turn outwards towards Lake Mývatn and the irregular lava formations south of the crater.',
@@ -41,7 +41,7 @@ export const nearbyData: readonly NearbyPlace[] = [
     '抵达口缘后，先向内看碗状火山口，再转向米湖和火山口南侧不规则的熔岩群。', '导航到指定登山口。坡面裸露且碎石松散，与赫维尔的平缓步道不同。沿开放的标记路线走，风大或脚下打滑时原路返回。',
     '从口缘步道把弧形口缘和内壁一起纳入画面。想拍完整轮廓，可在山脚后退取景。', '惠尔山和纳马山是同一座山吗？', '不是。惠尔山是米湖边的黑色火山口，纳马山则是赫维尔喷气孔旁的山脊。',
   ], { en: 'Vogar landowners oversee the protected area, its facilities and visitor services under the conservation agreement.', zh: 'Vogar 土地所有者依据保护协议照管保护区，并负责区内设施和游客服务。', source: 'https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024-11-19-Staekkun-natturuvaettisins-Hverfjalls-stadfest-af-radherra/' }),
-  place('dimmuborgir', 'Dimmuborgir', 'Lake Mývatn', 'myvatn', 'https://www.ust.is/english/visiting-iceland/protected-areas/north-east/dimmuborgir/', [
+  place('dimmuborgir', 'Dimmuborgir lava field', 'east shore of Lake Mývatn', 'myvatn', 'https://www.ust.is/english/visiting-iceland/protected-areas/north-east/dimmuborgir/', [
     'Dimmuborgir lava formations', 'Walk between solidified lava towers and arches on the east side of Lake Mývatn.',
     'The formations date to a lava flow about 2,300 years ago. Pillars and walls remained after a lava lake drained.',
     'The trails reveal a changing profile of pinnacles, hollows and arches. The formation named Kirkjan has an opening that resembles a vaulted church.',
@@ -76,7 +76,7 @@ export const nearbyData: readonly NearbyPlace[] = [
     '赫夫迪湖畔林地（Höfði）', '步行探索伸入米湖的小半岛，从林间望向湖中的熔岩柱。', '经过数十年种植，岬角形成了一片林地，与周围开阔的火山地带形成鲜明对比。',
     '从树木间的空隙向湖上看。抵达湖畔观景位置后，更容易分辨水面和离岸的熔岩柱。', '沿米湖东岸找到标有 Höfði 的入口，在半岛步道上游览。入口与步道以现场标示为准。',
     '用两株树之间的空隙框住湖面。在无风的日子，可以拍深色熔岩的倒影。', '这里是雷克雅未克的赫夫迪故居吗？', '不是。请搜索米湖的 Höfði，这里是一处湖畔林地。',
-  ]),
+  ], {"en":"The local municipality’s Höfði and Ytrivogar plan covers the Höfði recreation area and its visitor entrance.","zh":"Höfði 游憩区与游客入口纳入当地市镇的 Höfði 和 Ytrivogar 规划。","source":"https://ust.is/library/sida/Umhverfisstofnun/Ums%C3%B6gn%20H%C3%B6f%C3%B0i.pdf"}),
   place('grjotagja', 'Grjótagjá', 'Reykjahlíð, Lake Mývatn', 'myvatn', myvatn, [
     'Grjótagjá lava cave', 'Visit the lava rift near Reykjahlíð and see the geothermal pool from the cave entrance if open.',
     'The cave once served as a local bathing spot. Volcanic activity in the Krafla system heated the water and changed how the cave could be used.',
@@ -88,7 +88,7 @@ export const nearbyData: readonly NearbyPlace[] = [
     '格尔乔塔焦熔岩洞（Grjótagjá）', '探访雷恰利兹附近的熔岩裂隙，开放时在洞口看地热水池。', '洞中水池曾供当地人洗浴，克拉夫拉火山系统的活动使水温升高，改变了洞穴的使用方式。',
     '从地面观察裂缝，能理解洞穴在熔岩中的位置。洞口最明显的看点是深色岩壁与蓝色水面之间的反差。', '从雷恰利兹附近沿路牌前往。先阅读现场告示，留意洞口乱石。如遇关闭或落脚不稳，在外面观看即可。',
     '从稳固处对较亮的水面测光，让岩壁留在暗部。取景时请留出洞口通行空间。', '可以在洞里下水吗？', '不可以。这里适合短暂停留观赏，请遵守现场告示。',
-  ]),
+  ], { en: 'Grjótagjá is on private Vogar land. The landowners control access to the cave openings and can restrict entry to protect the site.', zh: '格尔乔塔焦洞穴坐落在 Vogar 私人土地上。洞口的通行由土地所有者管理，他们可为保护洞穴而限制进入。', source: 'https://ust.is/library/Skrar/Umsagnir/Skipulagstillogur/Deiliskipulag%20Skutustadahreppur%20Grjotagja%2C%20Vogagja%20o.fl.pdf' }),
   place('storagja', 'Stóragjá', 'Reykjahlíð, Lake Mývatn', 'myvatn', myvatn, [
     'Stóragjá lava rift', 'See a narrow lava fissure beside Reykjahlíð, with a more demanding entrance than the better-known Grjótagjá.',
     'Geothermal water collects below the steep walls of this fissure. It is a separate site from Grjótagjá, despite their similar names and blue water.',
@@ -100,7 +100,7 @@ export const nearbyData: readonly NearbyPlace[] = [
     '斯托拉焦熔岩裂隙（Stóragjá）', '查看雷恰利兹旁的狭窄熔岩裂隙，这里的入口比知名的 Grjótagjá 更难走。', '地热水积在陡峭的裂隙墙下。这里与 Grjótagjá 都有蓝色水面，名称也相似，但两者是独立景点。',
     '狭窄的开口和陡直的岩壁值得留意。留在地面观察，更容易看明白整条裂隙的形状。', '导航到雷恰利兹的 Stóragjá。下到裂隙内需经过陡峭路段，湿滑狭窄地形不适合所有游客。想往下探访时可先请当地向导确认是否开放。',
     '从安全稳固的公共区域顺着裂隙拍摄，不必靠近边缘。竖构图有利于表现深度。', '可以在这里泡澡吗？', '建议只观赏。当地旅游资料提示这里有水质问题，进入裂隙的路也很陡。',
-  ]),
+  ], {"en":"Stóragjá belongs to the landowners of Reykjahlíð. Follow local access signs at the surface approach.","zh":"Stóragjá 属于雷恰利兹的土地所有者。到地表入口后请遵守现场通行标识。","source":"https://vatnsidnadur.net/2021/06/21/hvar-er-ad-finna-heitar-laugar-a-islandi/"}),
   place('reykjahlid-church', 'Reykjahlíðarkirkja', 'Reykjahlíð, Lake Mývatn', 'myvatn', myvatn, [
     'Reykjahlíð church', 'See the white church and its setting beside the lava at the north end of Lake Mývatn.',
     'Local accounts remember the lava from the eighteenth-century Mývatn Fires flowing close to the church site. The church and cemetery give the lava landscape a human scale.',
@@ -112,7 +112,7 @@ export const nearbyData: readonly NearbyPlace[] = [
     '雷恰利兹教堂（Reykjahlíðarkirkja）', '到米湖北端看白色教堂和紧邻的熔岩地带。', '当地传说记载，18 世纪米湖火山喷发的熔岩一度逼近教堂所在地。教堂和墓园让人看到这片熔岩地貌与当地生活的联系。',
     '留意朴素的白墙和蓝色屋顶与深色熔岩的对照。这里也用于礼拜和纪念。', '到雷恰利兹后，请经教堂的公共通道前往。除非教区公布当天开放，请按外观参观来安排。',
     '从公共通道拍一张广角外观，把旁边的熔岩也拍进去。给礼拜者和扫墓者留出空间。', '现在的教堂是喷发时的建筑吗？', '传说讲的是旧教堂的地点。当前建筑历史和开放以教区资料为准。',
-  ]),
+  ], { en: "Reykjahlíðarkirkja is listed by the Church of Iceland under the Þingeyjar parish district.", zh: "冰岛国教会将雷恰利兹教堂列在 Þingeyjar 教区名下。", source: "https://kirkjan.is/kirkjur/reykjahlidarkirkja" }),
   place('sigurgeir-bird-museum', 'Sigurgeir’s Bird Museum', 'Ytri-Neslönd, Lake Mývatn', 'myvatn', 'https://www.fuglasafn.is/?lang=en', [
     'Sigurgeir’s Bird Museum', 'Use the lakeside bird collection to put Mývatn’s ducks and other waterbirds into context before watching them outdoors.',
     'The collection grew from the work of local bird collector Sigurgeir Stefánsson. The museum stands on the lakeshore near Ytri-Neslönd.',
@@ -148,7 +148,7 @@ export const nearbyData: readonly NearbyPlace[] = [
     '洛夫特赫利尔熔岩冰洞（Lofthellir）', '随向导前往米湖以东的熔岩洞，观察常年低温保存的地下冰体。', '这是一个熔岩洞。低温使水逐步结冰，在远离冰川的火山岩通道内也能形成持续存在的冰体。',
     '岩质洞顶与洞底冰体的反差最鲜明。冰体脆弱，洞口狭窄，参观时需要留意向导指引。', '从米湖一带预约导览。按运营方确认的集合点、着装和体力要求准备，不要自行开往地图图钉。',
     '请向导指出适合停留取景的位置。手持拍摄可减少停留时对狭窄通道的影响。', '可以无向导进入吗？', '地区旅游资料把这里列为随团参观项目。出发前向运营方确认开放季节和要求。',
-  ]),
+  ], {"en":"Guided tours arrange public access to the lava cave. Follow the directions from the operator named in your booking.","zh":"洞穴的公众参观由向导团安排。请遵循你所订运营方的集合和进洞指引。","source":"https://www.visitmyvatn.is/en/news/blog/things-to-do-in-myvatn"}),
   place('stora-viti', 'Stóra-Víti', 'Krafla, Reykjahlíð', 'krafla', myvatn, [
     'Stóra-Víti crater lake', 'See the water-filled explosion crater above the Krafla power station and distinguish it from Víti at Askja.',
     'The crater dates to the eruption of 1724 at the start of the Mývatn Fires. Water now fills much of the crater floor.',
@@ -160,7 +160,7 @@ export const nearbyData: readonly NearbyPlace[] = [
     '克拉夫拉维提火山口湖（Stóra-Víti）', '到克拉夫拉电站上方看积水的爆炸火山口，与阿斯恰的同名景点区分开。', '火山口形成于 1724 年米湖火山活动开始时的喷发。如今积水覆盖了大半个火山口底部。',
     '浅色湖水、深色斜坡和湖岸会随光线变化。俯看凹地时，也能辨认它和克拉夫拉其他地貌的位置关系。', '沿克拉夫拉公路前往有标识的入口。仅走开放步道。如口缘路段泥泞或关闭，可在入口区域观赏。',
     '从有标识的观景位置拍摄，把一段口缘作为前景。云隙光有时会加强水面和岩石的对照。', '这是阿斯恰的 Víti 火山口吗？', '不是。这里在米湖附近的克拉夫拉，阿斯恰是另一处高地目的地。',
-  ]),
+  ], { en: "Local landowners have been involved in building and maintaining the Krafla visitor trails. Follow access signs at the crater.", zh: "当地土地所有者参与克拉夫拉游客步道建设及维护。到火山口后请遵守现场通行标识。", source: "https://www.dailynorthern.com/2722/leirhnjuk-and-krafla-hiking-trails-in-myvatn-area-face-poor-conditions-amid-funding-dispute/" }),
   place('leirhnjukur', 'Leirhnjúkur', 'Krafla, Lake Mývatn', 'krafla', myvatn, [
     'Leirhnjúkur lava field', 'Walk through Krafla’s recent lava flows and geothermal ground on the designated Leirhnjúkur route.',
     'Leirhnjúkur lies in the Krafla volcanic system. Flows from Krafla’s late twentieth-century eruption sequence lie beside much older terrain.',
@@ -172,7 +172,7 @@ export const nearbyData: readonly NearbyPlace[] = [
     '莱尔纽库尔熔岩原（Leirhnjúkur）', '沿指定路线穿过克拉夫拉较年轻的熔岩流和地热区。', '莱尔纽库尔属于克拉夫拉火山系统。20 世纪后期喷发留下的熔岩紧邻更早的地貌。',
     '留意粗糙熔岩与浅色地热蚀变地面的分界。即使地面看起来已经凝固，蒸汽也可能显示地下仍有热量。', '从克拉夫拉公路上有标识的登山口进入，沿划定路线和木栈道走。遇到关闭路段请返回。',
     '给上升的蒸汽留足画面空间，用粗糙熔岩作前景。三脚架不要伸出步道。', '沿这条路线能直接绕到 Víti 湖吗？', '两处各有入口。想看火山口湖，请另行导航至 Stóra-Víti 的游客入口。',
-  ]),
+  ], { en: "Local landowners have been involved in work on the Leirhnjúkur visitor trails. Follow on-site signs for which sections you can walk.", zh: "当地土地所有者参与 Leirhnjúkur 游客步道建设与维护。可通行路段以现场标识为准。", source: "https://www.dailynorthern.com/2722/leirhnjuk-and-krafla-hiking-trails-in-myvatn-area-face-poor-conditions-amid-funding-dispute/" }),
   place('krafla-visitor-centre', 'Krafla Visitor Centre', 'Krafla Power Station, Reykjahlíð', 'krafla', krafla, [
     'Krafla Visitor Centre', 'Find out how steam from the Krafla volcanic system became part of Iceland’s electricity supply.',
     'Landsvirkjun’s geothermal station began generating power in the 1970s. Its visitor centre interprets a working power landscape.',
@@ -377,7 +377,7 @@ export const nearbyData: readonly NearbyPlace[] = [
     '阿尔德亚瀑布（Aldeyjarfoss）', '在 Bárðardalur 山谷上游，看斯乔尔凡达河沿玄武岩柱跌落。', '瀑布切过火山活动留下的玄武岩。岩石冷却后的节理形成了水流旁的柱体。',
     '留意浅色跌水两侧一列列深色岩柱。下方水池和转弯的岩崖能表现出河水的走势。', '沿 Bárðardalur 谷地开车前先查道路信息。接近高地的末段需要单独核实道路开放与车辆限制。',
     '在稳固处用岩柱立面框住跌水。水雾和松散岩石会影响脚下稳定，别靠近崖边。', '租来的车可以直接开到最后一段吗？', '出发前查看实时道路状态、车型限制和租车合同。',
-  ]),
+  ], {"en":"Þingeyjarsveit includes the falls in its municipal planning documents. Iceland’s Road Administration publishes access conditions for the roads into the area.","zh":"Þingeyjarsveit 市镇将瀑布纳入地方规划。进山道路的通行信息由冰岛公路管理局发布。","source":"https://www.thingeyjarsveit.is/static/files/skipulagsmal/adalskipulag/adalskipulag-2010-2022.pdf#page=27"}),
   place('vaglaskogur', 'Vaglaskógur Forest', 'Fnjóskadalur, Þingeyjarsveit', 'inland', forest, [
     'Vaglaskógur birch forest', 'Walk in a broad birch woodland in the Fnjóskadalur valley, with river and bridge viewpoints near the forest edge.',
     'The woodland is a prominent remnant of North Iceland’s birch landscape. A stone arch bridge built in the early twentieth century crosses the Fnjóská near the northern edge.',
