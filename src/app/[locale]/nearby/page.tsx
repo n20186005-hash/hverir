@@ -39,7 +39,7 @@ export default async function NearbyPage({ params }: Props) {
         </nav>
         <NearbyIndex locale={locale} />
       </main>
-      <Footer showDisclaimer={false} />
+      <Footer />
     </>
   );
 }

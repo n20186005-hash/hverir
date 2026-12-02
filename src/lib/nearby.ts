@@ -12,8 +12,6 @@ export const AREA_NAMES = {
   inland: { en: 'Inland North Iceland', zh: '冰岛北部内陆' },
 } as const;
 
-export const NEARBY_SOURCE_DATE = '2026-11-20';
-
 export type NearbyArea = keyof typeof AREA_NAMES;
 type Copy = {
   title: string;
@@ -80,8 +78,6 @@ export const NEARBY_TEXT = {
     walk: 'Getting there and visiting',
     photo: 'Photography',
     faq: 'Frequently asked questions',
-    sources: 'Visitor information and sources',
-    sourceDate: 'Sources consulted November 20, 2026',
     related: 'More in this area',
     home: 'Hverir visitor guide',
   },
@@ -95,8 +91,6 @@ export const NEARBY_TEXT = {
     walk: '交通与游览',
     photo: '拍摄建议',
     faq: '常见问题',
-    sources: '游览信息与资料来源',
-    sourceDate: '资料查阅于 2026 年 11 月 20 日',
     related: '同一区域的景点',
     home: '赫维尔游览指南',
   },

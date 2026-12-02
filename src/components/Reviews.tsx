@@ -1,5 +1,5 @@
 import { useTranslations } from 'next-intl';
-import { ATTRACTION, RATING } from '@/lib/site';
+import { ATTRACTION } from '@/lib/site';
 
 export default function Reviews() {
   const t = useTranslations('reviews');
@@ -56,9 +56,6 @@ export default function Reviews() {
           </a>
         </div>
 
-        <p className="mt-6 text-center text-xs" style={{ color: 'var(--text-muted)' }}>
-          {RATING.checkedAt}
-        </p>
       </div>
     </section>
   );

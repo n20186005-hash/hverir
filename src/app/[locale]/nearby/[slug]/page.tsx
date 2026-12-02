@@ -6,7 +6,7 @@ import type { ReactNode } from 'react';
 import Footer from '@/components/Footer';
 import LanguageToggle from '@/components/LanguageToggle';
 import { Link } from '@/i18n/navigation';
-import { AREA_NAMES, NEARBY_SOURCE_DATE, NEARBY_TEXT, getNearbyPlace, nearbyMap, nearbyPlaces, relatedPlaces, type Photo } from '@/lib/nearby';
+import { AREA_NAMES, NEARBY_TEXT, getNearbyPlace, nearbyMap, nearbyPlaces, relatedPlaces, type Photo } from '@/lib/nearby';
 import { arrivalCopy } from '@/lib/nearby-arrival';
 import { practicalInfo, publishedDetails } from '@/lib/nearby-practical';
 import { visitGuides } from '@/lib/nearby-guides';
@@ -139,6 +139,11 @@ export default async function NearbyAttractionPage({ params }: Props) {
           <GuideSection heading={zh ? '开放时间与通行' : 'Opening hours and access'}>
             <p>{hours}</p>
             {published?.hoursUrl && <a className="mt-2 inline-block underline" href={published.hoursUrl}>{zh ? '查看开放日历' : 'View the published opening hours'}</a>}
+            {!published?.hoursUrl && guide?.source && (
+              <a className="mt-2 inline-block underline" href={guide.source}>
+                {zh ? '查看步道与通行信息' : 'See trail and access information'}
+              </a>
+            )}
           </GuideSection>
         )}
         {price && (
@@ -193,16 +198,6 @@ export default async function NearbyAttractionPage({ params }: Props) {
             <a className="mt-2 inline-block underline" href={map}>{mapLabel}</a>
           </GuideSection>
         )}
-        <GuideSection heading={labels.sources}>
-          <p className="mb-2 text-sm"><time dateTime={guide ? '2026-12-02' : NEARBY_SOURCE_DATE}>{guide ? (locale === 'zh' ? '资料查阅于 2026 年 12 月 2 日' : 'Sources consulted December 2, 2026') : labels.sourceDate}</time></p>
-          <ul className="space-y-2">
-            <li><a className="underline" href={place.source}>{place.name} · {labels.sources}</a></li>
-            {guide?.source && guide.source !== place.source && (
-              <li><a className="underline" href={guide.source}>{locale === 'zh' ? '步道与通行信息' : 'Trail and access information'}</a></li>
-            )}
-            <li><a className="underline" href={map}>{labels.map}</a></li>
-          </ul>
-        </GuideSection>
         {related.length > 0 && (
           <GuideSection heading={labels.related}>
             <ul className="space-y-2">
@@ -215,7 +210,7 @@ export default async function NearbyAttractionPage({ params }: Props) {
           </GuideSection>
         )}
       </main>
-      <Footer showDisclaimer={false} />
+      <Footer />
     </>
   );
 }

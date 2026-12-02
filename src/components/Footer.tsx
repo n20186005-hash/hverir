@@ -3,7 +3,7 @@ import { Link } from '@/i18n/navigation';
 
 import { PARKING } from '@/lib/site';
 
-export default function Footer({ showDisclaimer = true }: { showDisclaimer?: boolean }) {
+export default function Footer() {
   const t = useTranslations('footer');
 
   return (
@@ -72,7 +72,6 @@ export default function Footer({ showDisclaimer = true }: { showDisclaimer?: boo
           style={{ borderTop: '1px solid var(--border-color)', color: 'var(--text-muted)' }}
         >
           <p>{t('rights')}</p>
-          {showDisclaimer && <p className="text-xs max-w-3xl mx-auto leading-relaxed">{t('disclaimer')}</p>}
         </div>
       </div>
     </footer>

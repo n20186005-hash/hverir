@@ -18,7 +18,6 @@ type GuideContent = {
   sections: Array<{ heading: string; items: string[] }>;
   faq: Array<{ q: string; a: string }>;
   sourceLabel?: string;
-  updated: string;
 };
 
 export default function GuidePage({ namespace, path, sourceUrl }: GuidePageProps) {
@@ -181,9 +180,6 @@ export default function GuidePage({ namespace, path, sourceUrl }: GuidePageProps
               </a>
             </p>
           )}
-          <p className="text-xs" style={{ color: 'var(--text-muted)' }}>
-            {t('updated')}
-          </p>
         </div>
 
         <div className="flex flex-wrap gap-4 text-sm">

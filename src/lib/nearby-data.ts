@@ -74,7 +74,7 @@ export const nearbyData: readonly NearbyPlace[] = [
     'Is this the Reykjavík Höfði house?', 'No. Search for Höfði on Lake Mývatn. This visit is a woodland walk.',
   ], [
     '赫夫迪湖畔林地（Höfði）', '步行探索伸入米湖的小半岛，从林间望向湖中的熔岩柱。', '经过数十年种植，岬角形成了一片林地，与周围开阔的火山地带形成鲜明对比。',
-    '从树木间的空隙向湖上看。抵达湖畔观景位置后，更容易分辨水面和离岸的熔岩柱。', '沿米湖东岸找到标有 Höfði 的入口，在半岛步道上游览。入口与步道以现场标示为准。',
+    '从树木间的空隙向湖上看。抵达湖畔观景位置后，更容易分辨水面和离岸的熔岩柱。', '沿米湖东岸找到标有 Höfði 的入口，在半岛步道上游览。从有标识的入口走上开放步道。',
     '用两株树之间的空隙框住湖面。在无风的日子，可以拍深色熔岩的倒影。', '这里是雷克雅未克的赫夫迪故居吗？', '不是。请搜索米湖的 Höfði，这里是一处湖畔林地。',
   ], {"en":"The local municipality’s Höfði and Ytrivogar plan covers the Höfði recreation area and its visitor entrance.","zh":"Höfði 游憩区与游客入口纳入当地市镇的 Höfði 和 Ytrivogar 规划。","source":"https://ust.is/library/sida/Umhverfisstofnun/Ums%C3%B6gn%20H%C3%B6f%C3%B0i.pdf"}),
   place('grjotagja', 'Grjótagjá', 'Reykjahlíð, Lake Mývatn', 'myvatn', myvatn, [
@@ -111,7 +111,7 @@ export const nearbyData: readonly NearbyPlace[] = [
   ], [
     '雷恰利兹教堂（Reykjahlíðarkirkja）', '到米湖北端看白色教堂和紧邻的熔岩地带。', '当地传说记载，18 世纪米湖火山喷发的熔岩一度逼近教堂所在地。教堂和墓园让人看到这片熔岩地貌与当地生活的联系。',
     '留意朴素的白墙和蓝色屋顶与深色熔岩的对照。这里也用于礼拜和纪念。', '到雷恰利兹后，请经教堂的公共通道前往。除非教区公布当天开放，请按外观参观来安排。',
-    '从公共通道拍一张广角外观，把旁边的熔岩也拍进去。给礼拜者和扫墓者留出空间。', '现在的教堂是喷发时的建筑吗？', '传说讲的是旧教堂的地点。当前建筑历史和开放以教区资料为准。',
+    '从公共通道拍一张广角外观，把旁边的熔岩也拍进去。给礼拜者和扫墓者留出空间。', '现在的教堂是喷发时的建筑吗？', '传说讲的是旧教堂的地点。参观现有教堂时，先看村里的教区开放公告。',
   ], { en: "Reykjahlíðarkirkja is listed by the Church of Iceland under the Þingeyjar parish district.", zh: "冰岛国教会将雷恰利兹教堂列在 Þingeyjar 教区名下。", source: "https://kirkjan.is/kirkjur/reykjahlidarkirkja" }),
   place('sigurgeir-bird-museum', 'Sigurgeir’s Bird Museum', 'Ytri-Neslönd, Lake Mývatn', 'myvatn', 'https://www.fuglasafn.is/?lang=en', [
     'Sigurgeir’s Bird Museum', 'Use the lakeside bird collection to put Mývatn’s ducks and other waterbirds into context before watching them outdoors.',
@@ -370,7 +370,7 @@ export const nearbyData: readonly NearbyPlace[] = [
     'Aldeyjarfoss waterfall', 'See the Skjálfandafljót river plunging past basalt columns at the upper end of Bárðardalur.',
     'The waterfall falls through basalt laid down by volcanic activity. Cooling joints in the rock formed the columns seen beside the water.',
     'Look at the rows of dark columns around the pale falling water. The pool below and bend in the cliffs help show the force and shape of the river.',
-    'Use current road information before driving up Bárðardalur. The final approach towards the highlands is a separate access decision, with road and vehicle restrictions to verify.',
+    'Use current road information before driving up Bárðardalur. Check the vehicle restrictions for the final highland road before leaving the valley.',
     'Frame the water with the column faces from stable ground. Avoid cliff edges, especially where loose rock or mist affects footing.',
     'Can I assume a rental car may use the final road?', 'No. Check the road’s current status, vehicle restrictions and your rental agreement before departure.',
   ], [

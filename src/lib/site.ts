@@ -24,11 +24,10 @@ export const ATTRACTION = {
     'https://maps.google.com/maps?q=Hverir%20Geothermal%20Area%2C%20N%C3%A1maskar%C3%B0%2C%20Iceland&z=15&output=embed',
 };
 
-/** Google Maps rating snapshot — page display only, with a visible check date. */
+/** Google Maps rating snapshot — page display only. */
 export const RATING = {
   value: 4.6,
   count: 10388,
-  checkedAt: 'Google Maps rating · checked November 20, 2026',
 };
 
 /** Parking at Hverir is operated by Sannir Landvættir and is chargeable 24/7, year-round. */
@@ -39,7 +38,6 @@ export const PARKING = {
   operatorFaqUrl: 'https://www.sannir.is/faq',
   operatorPhone: '+354 587 0444',
   rates: '1,400 / 3,000 / 7,000 ISK',
-  checkedAt: 'Parking information last checked: October 2026',
 };
 
 export function localePrefix(locale: string): string {

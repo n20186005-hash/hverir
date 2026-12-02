@@ -8,7 +8,7 @@
     "subtitle": "冰岛最活跃的地热区，Mývatn附近",
     "rating": "4.6(10,388)",
     "reviewCount": "10,388 条评价",
-    "ratingNote": "Google 地图评分 · 2026年11月20日核实",
+    "ratingNote": "Google 地图 · 2026 年 11 月 20 日",
     "hours": "全年24小时开放",
     "openMaps": "查看位置",
     "parking": "停车：全年全天收费",
@@ -76,7 +76,7 @@
     "city": "地区 / 位置",
     "cityValue": "冰岛东北部，靠近Mývatn和Reykjahlíð",
     "googleRating": "谷歌评分",
-    "ratingValue": "4.6 / 5 · 10,388 条评价（Google 地图，2026年11月20日核实）",
+    "ratingValue": "4.6 / 5 · 10,388 条评价（Google 地图，2026 年 11 月 20 日）",
     "phone": "咨询电话",
     "phoneValue": "无（自然景点，现场无工作人员）",
     "address": "地址",
@@ -300,7 +300,7 @@
   },
   "reviews": {
     "title": "评分与游客反馈",
-    "declaration": "Hverir 在 Google 地图上获得 4.6 / 5 分，共 10,388 条评价（2026年11月20日核实）。本站不转载具体的游客留言，请前往 Google 地图查看由作者本人署名并标注日期的评价。",
+    "declaration": "在 Google 地图看游客留言和实拍图，了解步道和观景点的实际情况。",
     "ratingLabel": "Google 地图评分",
     "ratingValue": "4.6 / 5",
     "countLabel": "评价数量",
@@ -323,7 +323,6 @@
     "privacy": "隐私政策",
     "terms": "服务条款",
     "cookies": "Cookie 设置",
-    "disclaimer": "免责声明：本网站为独立运营的游客指南，与冰岛政府、Visit Iceland或Mývatn保护区官方管理机构无任何隶属关系。本站提供的信息仅供旅行参考，情况可能随季节变化。建议出行前通过官方渠道进行核实。",
     "officialResourcesTitle": "官方旅游资源",
     "officialLinks": {
       "parking": "Hverir 停车运营方（Sannir）",
@@ -530,8 +529,7 @@
         "a": "当日票覆盖当天至午夜，期间可多次进出。多数游客在 Hverir 停留 1–2 小时；若加登 Námafjall 山，约需 3–4 小时。"
       }
     ],
-    "sourceLabel": "查询最新费率与缴费：Hverir 停车运营方（Sannir Landvættir）",
-    "updated": "停车信息最后核实：2026年10月"
+    "sourceLabel": "查询最新费率与缴费：Hverir 停车运营方（Sannir Landvættir）"
   },
   "hike": {
     "meta": {
@@ -630,7 +628,6 @@
         "a": "徒步免费，全天开放。但 Hverir 停车场全年全天收费，停车需缴费。"
       }
     ],
-    "sourceLabel": "当地旅游信息：Visit North Iceland / Visit Mývatn",
-    "updated": "登山信息最后核实：2026年10月"
+    "sourceLabel": "当地旅游信息：Visit North Iceland / Visit Mývatn"
   }
 }

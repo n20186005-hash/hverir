@@ -1,5 +1,5 @@
 import { useTranslations } from 'next-intl';
-import { ATTRACTION, RATING } from '@/lib/site';
+import { ATTRACTION } from '@/lib/site';
 
 export default function Hero() {
   const t = useTranslations('hero');
@@ -64,7 +64,7 @@ export default function Hero() {
             </a>
           </div>
 
-          <p className="text-xs text-white/60">{RATING.checkedAt}</p>
+          <p className="text-xs text-white/60">{t('ratingNote')}</p>
         </div>
       </div>
 

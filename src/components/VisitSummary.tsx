@@ -1,6 +1,6 @@
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
-import { ATTRACTION, PARKING } from '@/lib/site';
+import { ATTRACTION } from '@/lib/site';
 
 export default function VisitSummary() {
   const t = useTranslations('visitSummary');
@@ -96,9 +96,6 @@ export default function VisitSummary() {
           </div>
         </div>
 
-        <p className="mt-6 text-xs" style={{ color: 'var(--text-muted)' }}>
-          {PARKING.checkedAt}
-        </p>
       </div>
     </section>
   );

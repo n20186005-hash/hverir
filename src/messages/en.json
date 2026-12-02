@@ -8,7 +8,7 @@
     "subtitle": "Iceland's Most Active Geothermal Area, Near Mývatn",
     "rating": "4.6(10,388)",
     "reviewCount": "10,388 reviews",
-    "ratingNote": "Google Maps rating · checked November 20, 2026",
+    "ratingNote": "Google Maps · November 20, 2026",
     "hours": "Open 24 hours, year-round",
     "openMaps": "View Location",
     "parking": "Parking: paid 24/7",
@@ -76,7 +76,7 @@
     "city": "Region / Location",
     "cityValue": "Northeast Iceland, near Mývatn and Reykjahlíð",
     "googleRating": "Google Rating",
-    "ratingValue": "4.6 / 5 · 10,388 reviews (Google Maps, checked November 20, 2026)",
+    "ratingValue": "4.6 / 5 · 10,388 reviews (Google Maps, November 20, 2026)",
     "phone": "Info Phone",
     "phoneValue": "N/A (Natural site, no staff on-site)",
     "address": "Address",
@@ -300,7 +300,7 @@
   },
   "reviews": {
     "title": "Ratings & Visitor Feedback",
-    "declaration": "Hverir is rated 4.6 out of 5 based on 10,388 Google Maps reviews (checked November 20, 2026). We do not republish individual visitor comments on this page — please read them on Google Maps, where they are attributed and dated by their authors.",
+    "declaration": "Read traveler reviews and see their photos on Google Maps.",
     "ratingLabel": "Google Maps rating",
     "ratingValue": "4.6 / 5",
     "countLabel": "Reviews",
@@ -323,7 +323,6 @@
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookies": "Cookie Settings",
-    "disclaimer": "Disclaimer: This website is an independent visitor guide and is not affiliated with the Icelandic government, Visit Iceland, or the official management of Mývatn Protected Area. Information provided is for travel reference only. Conditions may vary by season. We recommend verifying with official sources before your visit.",
     "officialResourcesTitle": "Official Tourism Resources",
     "officialLinks": {
       "parking": "Hverir Parking Operator (Sannir)",
@@ -530,8 +529,7 @@
         "a": "A day pass covers the whole day until midnight and lets you come and go. Most visitors spend 1–2 hours at Hverir, or 3–4 hours if they also climb Námafjall."
       }
     ],
-    "sourceLabel": "Check current rates and pay: Hverir parking operator (Sannir Landvættir)",
-    "updated": "Parking information last checked: October 2026"
+    "sourceLabel": "Check current rates and pay: Hverir parking operator (Sannir Landvættir)"
   },
   "hike": {
     "meta": {
@@ -630,7 +628,6 @@
         "a": "The walk is free and open at all hours. You do have to pay for parking in the Hverir car park, which is chargeable 24 hours a day, year-round."
       }
     ],
-    "sourceLabel": "Area information: Visit North Iceland / Visit Mývatn",
-    "updated": "Hiking information last checked: October 2026"
+    "sourceLabel": "Area information: Visit North Iceland / Visit Mývatn"
   }
 }
