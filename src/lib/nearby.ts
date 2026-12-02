@@ -1,4 +1,5 @@
 import { guidePhotos, southCoastPlaces } from './nearby-guides';
+import { regionalPhotos } from './regional-photos';
 import { nearbyData } from './nearby-data';
 import type { AppLocale } from './site';
 
@@ -24,15 +25,15 @@ type Copy = {
   faq: readonly [question: string, answer: string];
 };
 
-type Photo = {
+export type Photo = {
   src: `/nearby/${string}`;
   source: string;
   author: string;
-  license: string;
-  licenseUrl: string;
+  license?: string;
+  licenseUrl?: string;
   width: number;
   height: number;
-  alt: Record<AppLocale, string>;
+  alt?: Record<AppLocale, string>;
 };
 
 export type NearbyPlace = {
@@ -48,7 +49,7 @@ export type NearbyPlace = {
 };
 
 export const nearbyPlaces: readonly NearbyPlace[] = [...nearbyData, ...southCoastPlaces].map((place) => {
-  const addedPhotos = guidePhotos[place.slug];
+  const addedPhotos = guidePhotos[place.slug] ?? regionalPhotos[place.slug];
   return addedPhotos ? { ...place, photos: [...(place.photos ?? []), ...addedPhotos] } : place;
 });
 const bySlug = new Map(nearbyPlaces.map((place) => [place.slug, place]));

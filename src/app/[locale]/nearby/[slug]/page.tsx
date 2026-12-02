@@ -6,7 +6,8 @@ import type { ReactNode } from 'react';
 import Footer from '@/components/Footer';
 import LanguageToggle from '@/components/LanguageToggle';
 import { Link } from '@/i18n/navigation';
-import { AREA_NAMES, NEARBY_SOURCE_DATE, NEARBY_TEXT, getNearbyPlace, nearbyMap, nearbyPlaces, relatedPlaces } from '@/lib/nearby';
+import { AREA_NAMES, NEARBY_SOURCE_DATE, NEARBY_TEXT, getNearbyPlace, nearbyMap, nearbyPlaces, relatedPlaces, type Photo } from '@/lib/nearby';
+import { arrivalCopy } from '@/lib/nearby-arrival';
 import { visitGuides } from '@/lib/nearby-guides';
 import { absoluteUrl, languageAlternates, type AppLocale } from '@/lib/site';
 
@@ -23,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const copy = place[locale];
   const title = visitGuides[slug]?.[locale].title ?? copy.title;
   const path = `/nearby/${slug}`;
-  const images = place.photos?.slice(0, 1).map((photo) => ({ url: photo.src, alt: photo.alt[locale] })) ?? [];
+  const images = place.photos?.slice(0, 1).map((photo) => ({ url: photo.src, alt: photo.alt?.[locale] ?? title })) ?? [];
   return {
     title: `${title} | Hverir`,
     description: copy.description,
@@ -40,6 +41,18 @@ function GuideSection({ heading, children }: { heading: string; children: ReactN
       <h2 className="font-display text-2xl">{heading}</h2>
       <div className="mt-2 leading-relaxed">{children}</div>
     </section>
+  );
+}
+
+function AttractionPhoto({ photo, locale, title }: { photo: Photo; locale: AppLocale; title: string }) {
+  return (
+    <figure className="mt-4">
+      <Image src={photo.src} width={photo.width} height={photo.height} alt={photo.alt?.[locale] ?? title} className="max-h-[32rem] h-auto w-full rounded-lg object-contain" />
+      <figcaption className="mt-1 text-sm">
+        {locale === 'zh' ? '照片来源' : 'Photo source'} · <a className="underline" href={photo.source}>{photo.author}</a>
+        {photo.license && photo.licenseUrl && <> · <a className="underline" href={photo.licenseUrl}>{photo.license}</a></>}
+      </figcaption>
+    </figure>
   );
 }
 
@@ -70,7 +83,7 @@ export default async function NearbyAttractionPage({ params }: Props) {
         <header className="pb-7">
           <p>{AREA_NAMES[place.area][locale]}</p>
           <h1 className="mt-2 font-display text-4xl sm:text-5xl">{title}</h1>
-          <p className="mt-3 text-lg">{content.description}</p>
+          <p className="mt-3 text-lg">{arrivalCopy[slug]?.[locale] ?? content.description}</p>
           {visit && <p className="mt-3 text-sm">{visit.access}</p>}
           <a href={map} className="mt-4 inline-block underline underline-offset-4">{zh ? `在 Google 地图搜索 ${title}` : `Find ${title} in Google Maps`}</a>
         </header>
@@ -79,12 +92,7 @@ export default async function NearbyAttractionPage({ params }: Props) {
             <p className="mt-2"><strong>{zh ? '管理与保护' : 'Management and conservation'}</strong> · {place.manager[locale]} <a className="underline" href={place.manager.source}>{zh ? '管理与保护资料' : 'Management and conservation information'}</a></p>
           )}
           <p className={place.manager ? 'mt-3' : undefined}>{content.history}</p>
-          {place.photos?.[0] && (
-            <figure className="mt-4">
-              <Image src={place.photos[0].src} width={place.photos[0].width} height={place.photos[0].height} alt={place.photos[0].alt[locale]} className="max-h-[32rem] h-auto w-full rounded-lg object-contain" />
-              <figcaption className="mt-1 text-sm"><a className="underline" href={place.photos[0].source}>{place.photos[0].author}</a> · <a className="underline" href={place.photos[0].licenseUrl}>{place.photos[0].license}</a></figcaption>
-            </figure>
-          )}
+          {place.photos?.[0] && <AttractionPhoto photo={place.photos[0]} locale={locale} title={title} />}
         </GuideSection>
         {visit && (
           <GuideSection heading={zh ? '基础信息' : 'Visitor information'}>
@@ -125,10 +133,7 @@ export default async function NearbyAttractionPage({ params }: Props) {
         <GuideSection heading={labels.photo}>
           <p>{content.photo}</p>
           {place.photos?.slice(1).map((photo) => (
-            <figure key={photo.src} className="mt-4">
-              <Image src={photo.src} width={photo.width} height={photo.height} alt={photo.alt[locale]} className="h-auto w-full rounded-lg" />
-              <figcaption className="mt-1 text-sm"><a className="underline" href={photo.source}>{photo.author}</a> · <a className="underline" href={photo.licenseUrl}>{photo.license}</a></figcaption>
-            </figure>
+            <AttractionPhoto key={photo.src} photo={photo} locale={locale} title={title} />
           ))}
         </GuideSection>
         {visit && (
