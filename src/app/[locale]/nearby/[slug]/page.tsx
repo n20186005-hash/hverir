@@ -182,7 +182,7 @@ export default async function NearbyAttractionPage({ params }: Props) {
           </GuideSection>
         )}
       </main>
-      <Footer />
+      <Footer showDisclaimer={false} />
     </>
   );
 }
