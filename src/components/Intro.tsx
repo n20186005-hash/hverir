@@ -73,6 +73,10 @@ export default function Intro() {
           </h2>
           <div className="text-base leading-relaxed whitespace-pre-wrap" style={{ color: 'var(--text-secondary)' }}>
             {tOff('text')}
+            <div className="mt-4 flex flex-wrap gap-4 underline">
+              <a href="https://www.sannir.is/hv">Sannir Landvættir · Hverir</a>
+              <a href="https://www.northiceland.is/en/destinations/nature/geothermal-areas/namafjall">Visit North Iceland · Námafjall</a>
+            </div>
           </div>
         </div>
       </div>

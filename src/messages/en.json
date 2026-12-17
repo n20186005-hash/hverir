@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Hverir Geothermal Area – Parking Fees & Visitor Guide",
-    "description": "Explore Hverir (Námaskarð) near Lake Mývatn, Iceland. Find parking fees, payment options, directions, bubbling mud pools, hiking tips and visitor safety advice."
+    "title": "Hverir (Námaskarð) | Parking & Geothermal Walk near Mývatn",
+    "description": "Visiting Hverir or Hverarönd? Find the car park off Route 1 east of Námaskarð, check how to pay and follow marked paths to the mud pots without climbing Námafjall."
   },
   "hero": {
     "title": "Hverir",
-    "subtitle": "Iceland's Most Active Geothermal Area, Near Mývatn",
+    "subtitle": "The geothermal field at Námaskarð, east of Lake Mývatn",
     "rating": "4.6(10,388)",
     "reviewCount": "10,388 reviews",
     "ratingNote": "Google Maps · November 20, 2026",
@@ -34,16 +34,15 @@
   },
   "intro": {
     "aboutTitle": "About Hverir",
-    "aboutText": "Hverir (also known as Hverarönd or Námafjall) is one of Iceland's most active and accessible geothermal areas, located on the slopes of Námafjall mountain near Mývatn in North Iceland. This otherworldly landscape features boiling mud pots, hissing steam vents, colorful mineral deposits, and the pungent smell of sulfur that makes you feel like you've landed on another planet.",
-    "title": "Explore Iceland's Alien Landscape",
-    "description": "As you approach Hverir from the Ring Road, you'll first notice the steam rising from the ground like smoke from a distant fire. The air carries a strong sulfur scent—some love it, some hate it, but everyone remembers it.\n\nWalking along the marked pathways, you'll see mud pots bubbling furiously, their surfaces popping and gurgling like a witch's cauldron. The colors are surreal: bright yellow sulfur crystals, rusty red iron deposits, and chalky white clay create a painter's palette across the alien terrain.\n\nDon't miss the climb up Námafjall mountain behind the geothermal field. The view from the top overlooks the entire Mývatn region, with steam rising from Hverir on one side and the blue waters of Mývatn lake on the other. It's one of the most photogenic spots in all of Iceland.",
+    "aboutText": "If you are looking for the bubbling mud pots, plan one stop. Hverir and Hverarönd refer to the geothermal field at the eastern foot of Námafjall. Námaskarð is the pass on Route 1, and visitor guides also use its name for the field. From Lake Mývatn, cross the pass and look for the Hverir car park as you descend on the east side.",
+    "title": "Hverir, Hverarönd or Námaskarð?",
+    "description": "If you are looking for the bubbling mud pots, plan one stop. Hverir and Hverarönd refer to the geothermal field at the eastern foot of Námafjall. Námaskarð is the pass on Route 1, and visitor guides also use its name for the field. From Lake Mývatn, cross the pass and look for the Hverir car park as you descend on the east side.",
     "visitGuide": {
-      "title": "Visit Tips",
+      "title": "From the car park",
       "items": [
-        "Strong sulfur smell—bring a scarf to cover your nose if sensitive",
-        "Stay on marked paths—the ground is fragile and dangerous",
-        "Morning or evening light is best for photography",
-        "Combine with nearby Mývatn geothermal baths for a perfect day"
+        "Check the vehicle category and payment signs before walking away.",
+        "Take the marked path into the field. Watch the mud pots from the path, even if the ground beside it looks dry.",
+        "If steam hides the next marker, wait for a clear view before moving. Retrace the marked route if you need to turn back."
       ]
     },
     "highlights": {
@@ -56,12 +55,11 @@
       ]
     },
     "alsoKnownAs": {
-      "title": "Also Known As",
+      "title": "Reading the map",
       "items": [
-        "Hverarönd",
-        "Námaskarð",
-        "Námafjall Geothermal Area",
-        "Hverir Geothermal Field"
+        "Hverir or Hverarönd — the mud pots and steam vents.",
+        "Námaskarð — the road pass and a common name for this stop.",
+        "Námafjall — the mountain above the field. The ridge hike is optional."
       ]
     }
   },
@@ -134,21 +132,21 @@
     "bus": "By Bus",
     "car": {
       "title": "By Bus",
-      "desc": "Take the Strætó bus route 56 (Akureyri-Mývatn). Ask the driver to stop at Hverir (Námafjall). Check the latest schedule on the Straeto.is website as service is limited."
+      "desc": "Check your exact stop and return service with Strætó. A bus to Reykjahlíð does not guarantee a stop at the geothermal field."
     },
     "metro": "By Car (Recommended)",
     "metroDesc": "Directly on the Ring Road, 6 km from Reykjahlíð. Paid car park on-site (EasyPark or QR code). The most flexible way to explore the area.",
     "train": "From Reykjavik",
     "trainDesc": "About 480 km from Reykjavik. Drive the Ring Road northeast for about 6 hours. Alternatively, take a domestic flight to Akureyri (45 mins) then drive 1 hour to Hverir.",
-    "busDesc": "Strætó bus route 56 stops at Hverir. Check the latest schedule on Straeto.is. Very limited service, recommended only for budget travelers.",
+    "busDesc": "Check your exact stop and return service with Strætó. A bus to Reykjahlíð does not guarantee a stop at the geothermal field.",
     "taxi": "From Akureyri Airport",
     "taxiDesc": "About 105 km from Akureyri. Rent a car at the airport (highly recommended) and drive about 1.5 hours via the Ring Road. Taxis are expensive and not recommended.",
     "rideshare": "Parking",
     "rideshareDesc": "Paid car park right next to the Ring Road. Spaces are limited and fill up in July. Overnight stays and camping are not allowed.",
     "cycling": "Walking (from parking)",
-    "cyclingDesc": "From the parking lot, it's a short 1-2 minute walk to the main geothermal area. Wooden boardwalks lead you through the site.",
+    "cyclingDesc": "Take the marked path into the field. Watch the mud pots from the path, even if the ground beside it looks dry.",
     "fromStation": "From Reykjahlíð (Mývatn)",
-    "fromStationDesc": "Only 6 km away. A quick 7-minute drive, or a 1.5-hour scenic walk along the Ring Road and hiking trails.",
+    "fromStationDesc": "Drive east on Route 1 over Námaskarð and follow signs to the Hverir parking area.",
     "fromAkureyri": "From Akureyri",
     "fromAkureyriDesc": "About 105 km via the Ring Road (Route 1). Drive northeast for about 1.5 hours. The route passes through beautiful volcanic landscapes."
   },
@@ -165,20 +163,20 @@
       },
       {
         "title": "Modern Tourism & Conservation",
-        "content": "Today, Hverir is one of Iceland's most visited natural attractions, especially popular among Ring Road road-trippers. Wooden boardwalks have been installed to protect both visitors and the fragile geothermal ground.\n\nVisitors are strongly advised to stay on marked paths. The thin crust of the ground can collapse, leading to severe burns from the boiling mud or steam underneath. The site is managed by the Icelandic Environment Agency as part of the Mývatn protected area."
+        "content": "The field is on private land. Visit North Iceland asks visitors to stay on designated paths at all times, both for safety and to protect fragile mineral deposits."
       }
     ]
   },
   "route": {
-    "title": "Recommended Route",
-    "overview": "A half-day trip (3-4 hours) is recommended. Arrive at Hverir, walk the boardwalks through the geothermal field, then hike up Námafjall mountain for panoramic views. End your visit with a relaxing soak at the nearby Mývatn Nature Baths.",
+    "title": "Walking at Hverir: six questions",
+    "overview": "For a short visit, stay at the foot of the mountain. Choose your turning point according to visibility and the signs on the day.",
     "steps": [
-      "Arrive & park: Park in the paid lot next to the Ring Road (EasyPark or QR code on the signs), a 1-minute walk to the site",
-      "Walk the geothermal field: Follow the wooden boardwalks to see boiling mud pots, steam vents, and colorful mineral deposits",
-      "Photo stop: Capture the surreal landscape with steam rising in the background",
-      "Hike Námafjall: Climb the mountain behind Hverir (about 30-45 mins round trip) for panoramic views of Mývatn",
-      "Visit nearby Krafla: Drive 10 minutes to the Krafla volcanic crater and Víti explosion crater",
-      "Relax at Mývatn Nature Baths: End your day with a geothermal soak (20 mins from Hverir)"
+      "Where should I park? Follow the signed entrance to the Hverir lot off Route 1 east of the pass. If your map ends at the high point of the road, check the destination before stopping.",
+      "Do I pay for a brief stop? Yes. Parking charges apply day and night throughout the year. Match the vehicle to the category on the sign, even for a quick photo stop.",
+      "Which path takes me to the mud pots? Start on the marked paths from the car park into the steaming field. You can see the mud bubbling from the lower paths without taking the uphill trail.",
+      "How close can I get to a vent? Let the path boundary set the limit. Use the camera zoom for details of the mineral crust and keep the tripod legs on the path too.",
+      "What if mud or steam blocks the way? Stop where you can see the path. If the way ahead stays unclear, return along the marked section when visible. Never cut across the crust to bypass a wet patch.",
+      "Do I need to finish a loop? No. Follow any directional signs and use an open marked route back to the car park. Leave the ridge for a separate hike if daylight or visibility is limited."
     ],
     "tips": {
       "title": "Travel Tips",
@@ -337,8 +335,8 @@
     "exploreHike": "Námafjall Hike"
   },
   "officialManagement": {
-    "title": "About Hverir",
-    "text": "Hverir (also known as Hverarönd) is one of Iceland's most active geothermal areas, located on the slopes of Námafjall mountain near Mývatn in North Iceland. The site is managed by the Icelandic Environment Agency as part of the Mývatn protected area, attracting visitors from around the world with its boiling mud pots, steam vents, and otherworldly landscapes."
+    "title": "Parking at Hverir",
+    "text": "Sannir Landvættir lists paid parking around the clock. The signs have QR codes for different purposes. Choose the payment option if you want to pay directly, or use EasyPark. Check whether CameraPark has already started a session for your vehicle before paying again."
   },
   "header": {
     "home": "Home",
