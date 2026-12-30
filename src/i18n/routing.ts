@@ -9,6 +9,7 @@ export const routing = defineRouting({
   },
   pathnames: {
     '/': '/',
+    '/myvatn-travel-map': '/myvatn-travel-map',
     '/nearby': '/nearby',
     '/nearby/[slug]': '/nearby/[slug]',
     '/parking': '/parking',

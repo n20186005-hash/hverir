@@ -29,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
-  for (const path of ['/nearby', ...nearbyPlaces.map(({ slug }) => `/nearby/${slug}`)]) {
+  for (const path of ['/myvatn-travel-map', '/nearby', ...nearbyPlaces.map(({ slug }) => `/nearby/${slug}`)]) {
     for (const locale of ['en', 'zh']) {
       entries.push({ url: absoluteUrl(locale, path), alternates: { languages: languageAlternates(path) } });
     }

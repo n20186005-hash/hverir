@@ -11,6 +11,11 @@ export default function NearbyIndex({ locale, compact = false }: { locale: AppLo
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6" id="nearby">
       {compact ? <h2 className="font-display text-3xl">{locale === 'zh' ? '周边游览' : 'Explore nearby'}</h2> : <h1 className="font-display text-4xl">{copy.title}</h1>}
       <p className="mt-3 max-w-2xl">{copy.description}</p>
+      {!compact && (
+        <Link className="mt-4 inline-block font-semibold underline underline-offset-4" href="/myvatn-travel-map">
+          {locale === 'zh' ? '米湖自驾地图 · 五条主题路线' : 'Mývatn travel map · Five themed drives'}
+        </Link>
+      )}
       <div className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {Object.entries(AREA_NAMES).map(([area, label]) => {
           const places = nearbyPlaces.filter((place) => place.area === area);
